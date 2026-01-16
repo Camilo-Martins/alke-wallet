@@ -2,16 +2,108 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script
-      src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
-      crossorigin="anonymous"
-    ></script>
-    <title>Document</title>
+    <title>Enviar dinero</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/sendMoney.js"></script>
+
+    <link rel="stylesheet" href="styles/css/styles.css" />
   </head>
-  <body></body>
+
+  <body class="bg-light">
+    <nav class="navbar navbar-light bg-white shadow-sm">
+      <a href="menu.html" class="navbar-brand h6 mb-0">Alke Wallet</a>
+    </nav>
+    <main class="container vh-100 d-flex align-items-center justify-content-center">
+      <div class="row w-100">
+        <div class="col-md-6">
+          <div class="login-card mb-4">
+            <div class="card mb-3">
+              <div class="card-body text-center">
+                <h6 class="text-muted mb-1">AGREGAR NUEVO CONTACTO</h6>
+                <strong>Ingrese datos</strong>
+              </div>
+            </div>
+
+            <form id="addContactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName">Nombre</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="contactName"
+                  placeholder="Nombre del contacto"
+                  required
+                />
+                <div class="invalid-feedback">Ingresa un nombre válido.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactAccount">Cuenta</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="contactAccount"
+                  placeholder="129383824"
+                  required
+                />
+                <div class="invalid-feedback">Ingresa una cuenta válida.</div>
+              </div>
+
+              <button class="btn btn-primary btn-block">Agregar</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="login-card">
+            <div class="card mb-4">
+              <div class="card-body text-center">
+                <h6 class="text-muted">Saldo disponible</h6>
+                <h2 id="saldo">$100000</h2>
+              </div>
+            </div>
+
+            <h1 class="h5 text-center mb-4">Enviar dinero</h1>
+
+            <form id="sendForm" novalidate>
+              <div class="form-group">
+                <label for="contact">Contacto</label>
+                <select class="form-control" id="contact" required>
+                  <option value="" disabled selected>Selecciona un contacto</option>
+                </select>
+                <div class="invalid-feedback">Selecciona un contacto válido.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="amount">Monto</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="amount"
+                  min="1"
+                  placeholder="$500"
+                  required
+                />
+                <div class="invalid-feedback">Ingresa un monto válido.</div>
+              </div>
+
+              <button class="btn btn-primary btn-block">Enviar</button>
+            </form>
+
+            <div id="feedback" class="alert mt-3 d-none"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>

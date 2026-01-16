@@ -1,0 +1,79 @@
+.login-card {
+  background-color: #ffffff;
+  padding: 2.25rem 2rem;
+  border-radius: 0.75rem;
+  width: 100%;
+  max-width: 420px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 0.35rem;
+}
+
+.form-control {
+  height: calc(1.5em + 0.9rem + 2px);
+  font-size: 0.95rem;
+  border-radius: 0.4rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.15rem rgba(0, 123, 255, 0.25);
+}
+
+.form-control.is-invalid {
+  border-color: #dc3545;
+}
+
+.invalid-feedback {
+  font-size: 0.75rem;
+}
+
+.btn-primary {
+  padding: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 0.4rem;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.85;
+  cursor: not-allowed;
+}
+
+a.text-secondary {
+  font-size: 0.8rem;
+}
+
+a.text-secondary:hover {
+  text-decoration: underline;
+}
+
+.alert {
+  font-size: 0.85rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.4rem;
+}
+
+@media (max-width: 400px) {
+  .login-card {
+    padding: 1.75rem 1.5rem;
+  }
+}
